@@ -1,0 +1,4 @@
+# Entorno de Ejecución
+Navegador: Compatible con Web Crypto API (Chrome 37+, Firefox 34+, Edge 12+)
+Entorno: Vanilla JavaScript (ES6+)
+Documentación: Markdown
